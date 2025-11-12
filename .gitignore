@@ -135,7 +135,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -143,6 +142,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+.venv
 
 # Spyder project settings
 .spyderproject
@@ -205,3 +205,5 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+config.bat
+node_modules
