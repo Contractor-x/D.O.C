@@ -217,6 +217,8 @@ class AgeChecker:
         """
         import asyncio
 
+import utils.transport
+import utils.session
         tasks = [
             self.check_drug_age_safety(
                 drug["drug_name"],
